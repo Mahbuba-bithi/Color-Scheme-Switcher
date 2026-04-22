@@ -1,0 +1,90 @@
+/* Reset */
+   *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+     padding-top: 40px;
+}
+
+/* Top Buttons */
+.canvas{
+    margin-bottom: 30px;
+}
+
+.canvas button{
+    padding: 12px 25px;
+     margin: 10px; 
+    border: none;
+    border-radius: 8px;
+    background: #222;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.canvas button:hover{
+    background: #444;
+}
+
+/* Heading */
+h1{
+    margin-bottom: 30px;
+    color: #222;
+}
+
+/* Color Boxes Layout */
+.button{
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+    margin: 2px;
+    border-radius: 12px;
+    border: 3px solid #333;
+    cursor: pointer;
+}
+
+
+
+/* colors */
+#grey{
+    background: grey;
+}
+
+#white{
+    background: white;
+}
+
+#yellow{
+    background: yellow;
+}
+
+#purple{
+    background: purple;
+     display: block;
+     
+     margin: 15px auto;
+    
+}
+
+
+
+/* Bottom Text */
+h2{
+    margin-top: 30px;
+    font-size: 22px;
+    color: #333;
+}
+
+h2 span{
+    display: block;
+    margin-top: 10px;
+    font-size: 18px;
+    color: #666;
+}
